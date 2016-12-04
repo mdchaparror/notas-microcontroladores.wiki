@@ -9,7 +9,7 @@ Desde hace algún tiempo he querido organizar un poco los proyectos y demás cos
 ## LaunchPads de la serie TivaC  
 Cuento con dos tarjetas de desarrollo de esta serie de Texas instruments
 ### TM4C123G LaunchPad: 
- 1. Hardware OpenSource([esquemáticos](https://github.com/))  
+ 1. Hardware OpenSource([esquemáticos](https://github.com/mdchaparror/notas-microcontroladores/tree/master/TM4C123GXL%20/esquematicos))  
  2. Microcontrolador TM4C123GXL 
     *  32 bit, Arm Cortex M4 80 MHz  
     *  12 SAR ADC de 12 bits  
@@ -22,7 +22,7 @@ Cuento con dos tarjetas de desarrollo de esta serie de Texas instruments
  4. 2 Pulsadores
  5. 1 Pulsador de reset.
  6. Interfaz de Debug (ICDI)  
- ![TMC123](https://github.com/mdchaparror/notas-microcontroladores/blob/master/Documentos-wiki/Imagenes/TMC123.png)
+    ![TMC123](https://github.com/mdchaparror/notas-microcontroladores/blob/master/Documentos-wiki/Imagenes/TMC123.png)
  
 ### TM4C129 Connected LaunchPad:
   1. Hardware OpenSource([esquemáticos](https://github.com/))  

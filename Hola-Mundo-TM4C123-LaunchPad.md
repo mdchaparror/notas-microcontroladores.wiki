@@ -27,5 +27,5 @@ como `RED_LED` , `GREEN_LED`, `BLUE_LED`, con la combinación de estos 3 bit pod
  &nbsp;<font color="#d35400">digitalWrite</font><font color="#000000">(</font><font color="#000000">BLUE_LED</font><font color="#434f54">,</font> <font color="#000000">num</font> <font color="#434f54">&</font> <font color="#000000">MASK_B</font><font color="#000000">)</font><font color="#000000">;</font>
 <font color="#000000">}</font>
 </pre>
-[GitHub code: Hola Mundo RGB](https://github.com/mdchaparror/notas-microcontroladores/tree/master/TM4C1294/HolaMundoRGB)
-<iframe width="560" height="315" src="https://www.youtube.com/embed/cweOei34z1E" frameborder="0" allowfullscreen></iframe>
+[GitHub code: Hola Mundo RGB](https://github.com/mdchaparror/notas-microcontroladores/tree/master/TM4C1294/HolaMundoRGB)  
+[![Video youtube](https://i.ytimg.com/vi/cweOei34z1E/hqdefault.jpg?custom=true&w=196&h=110&stc=true&jpg444=true&jpgq=150&sp=400&sigh=wtdUy44S1WS2AjzR-m9ACgfAI0E)](https://www.youtube.com/watch?v=cweOei34z1E "Hola Mundo TivaC RGB")

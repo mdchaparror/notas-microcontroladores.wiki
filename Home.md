@@ -21,8 +21,8 @@ Cuento con dos tarjetas de desarrollo de esta serie de Texas instruments
  3. Led RGB.
  4. 2 Pulsadores
  5. 1 Pulsador de reset.
- 6. Interfaz de Debug (ICDI)
- 
+ 6. Interfaz de Debug (ICDI)  
+ ![TMC123](https://github.com/mdchaparror/notas-microcontroladores/blob/master/Documentos-wiki/Imagenes/TMC123.png)
  
 ### TM4C129 Connected LaunchPad:
   1. Hardware OpenSource([esquemáticos](https://github.com/))  

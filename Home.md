@@ -25,7 +25,7 @@ Cuento con dos tarjetas de desarrollo de esta serie de Texas instruments
     ![TMC123](https://github.com/mdchaparror/notas-microcontroladores/blob/master/Documentos-wiki/Imagenes/TMC123.png)
  
 ### TM4C129 Connected LaunchPad:
-  1. Hardware OpenSource([esquemáticos](https://github.com/))  
+  1. Hardware OpenSource([esquemáticos](https://github.com/mdchaparror/notas-microcontroladores/tree/master/TM4C1294/esquematicos))  
 
 
 

@@ -1,7 +1,6 @@
 # Notas Microcontroladores
 Desde hace algún tiempo he querido organizar un poco los proyectos y demás cosas que he ido aprendiendo a medida que voy jugando con diferentes tarjetas de desarrollo que he adquirido, las cuales menciono a continuación:  
 * TivaC (TM4C123 y TM4C129)
-* Stellaris Launchpad
 * Microcontroladores AVR, Arduino Mega
 * Módulos ESP8266.
 * RaspBerry Pi.  
@@ -43,5 +42,6 @@ Cuento con dos tarjetas de desarrollo de esta serie de Texas instruments
   6. Interfaz de Debug (ICDI)  
     <img src="https://github.com/mdchaparror/notas-microcontroladores/wiki/Imagenes/TMC129.png" width="400" align="center">
 
-
+### Módulos ESP8266  
+### RaspBerry PI
 

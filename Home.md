@@ -41,7 +41,7 @@ Cuento con dos tarjetas de desarrollo de esta serie de Texas instruments
   4. 2 Pulsadores
   5. 1 Pulsador de reset.
   6. Interfaz de Debug (ICDI)  
-    <img src="https://github.com/mdchaparror/notas-microcontroladores/wiki/Imagenes/TMC129.png" width="250" align="center">
+    <img src="https://github.com/mdchaparror/notas-microcontroladores/wiki/Imagenes/TMC129.png" width="400" align="center">
 
 
 
